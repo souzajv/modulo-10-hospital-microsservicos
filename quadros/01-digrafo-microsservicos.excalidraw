@@ -1,0 +1,137 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "inteli-matematica-quadros",
+  "elements": [
+    {
+      "type": "rectangle",
+      "id": "q01-box",
+      "x": 40, "y": 40, "width": 580, "height": 500,
+      "strokeColor": "#fab005", "backgroundColor": "#fff3bf",
+      "fillStyle": "solid", "strokeWidth": 2, "roughness": 1,
+      "roundness": { "type": 3 }, "isDeleted": false
+    },
+    {
+      "type": "text",
+      "id": "q01-titulo",
+      "x": 60, "y": 55, "width": 540, "height": 30,
+      "text": "Item a — Dígrafo dos microsserviços",
+      "fontSize": 22, "fontFamily": 1, "strokeColor": "#1971c2",
+      "textAlign": "left", "verticalAlign": "top", "lineHeight": 1.25,
+      "isDeleted": false
+    },
+    {
+      "type": "text",
+      "id": "q01-vertices",
+      "x": 60, "y": 88, "width": 540, "height": 55,
+      "text": "V = { A, B, C, D, E }\nA=Atend.  B=Triagem  C=Consultório  D=Lab  E=Faturamento",
+      "fontSize": 16, "fontFamily": 1, "strokeColor": "#1e1e1e",
+      "textAlign": "left", "verticalAlign": "top", "lineHeight": 1.25,
+      "isDeleted": false
+    },
+    {
+      "type": "text",
+      "id": "q01-adj",
+      "x": 60, "y": 148, "width": 260, "height": 160,
+      "text": "Lista de adjacência\n(saídas de cada vértice):\n\nA → B, E\nB → C, D\nC → C, D, E\nD → C, E\nE → A",
+      "fontSize": 16, "fontFamily": 1, "strokeColor": "#1e1e1e",
+      "textAlign": "left", "verticalAlign": "top", "lineHeight": 1.25,
+      "isDeleted": false
+    },
+    {
+      "type": "text",
+      "id": "q01-tabela",
+      "x": 330, "y": 148, "width": 270, "height": 200,
+      "text": "Tabela dos 10 arcos:\n\n 1. A → B    6. C → D\n 2. A → E    7. C → E\n 3. B → C    8. D → C\n 4. B → D    9. D → E\n 5. C → C   10. E → A",
+      "fontSize": 16, "fontFamily": 1, "strokeColor": "#1e1e1e",
+      "textAlign": "left", "verticalAlign": "top", "lineHeight": 1.25,
+      "isDeleted": false
+    },
+    {
+      "type": "rectangle",
+      "id": "vA", "x": 80, "y": 330, "width": 44, "height": 36,
+      "strokeColor": "#495057", "backgroundColor": "#ffffff",
+      "fillStyle": "solid", "strokeWidth": 2, "roughness": 1,
+      "roundness": { "type": 3 }, "isDeleted": false
+    },
+    {
+      "type": "text", "id": "vA-t", "x": 92, "y": 338, "width": 20, "height": 20,
+      "text": "A", "fontSize": 18, "fontFamily": 1, "strokeColor": "#1e1e1e",
+      "textAlign": "center", "verticalAlign": "middle", "lineHeight": 1.25, "isDeleted": false
+    },
+    {
+      "type": "rectangle",
+      "id": "vB", "x": 180, "y": 330, "width": 44, "height": 36,
+      "strokeColor": "#495057", "backgroundColor": "#ffffff",
+      "fillStyle": "solid", "strokeWidth": 2, "roughness": 1,
+      "roundness": { "type": 3 }, "isDeleted": false
+    },
+    {
+      "type": "text", "id": "vB-t", "x": 192, "y": 338, "width": 20, "height": 20,
+      "text": "B", "fontSize": 18, "fontFamily": 1, "strokeColor": "#1e1e1e",
+      "textAlign": "center", "verticalAlign": "middle", "lineHeight": 1.25, "isDeleted": false
+    },
+    {
+      "type": "rectangle",
+      "id": "vC", "x": 280, "y": 330, "width": 44, "height": 36,
+      "strokeColor": "#495057", "backgroundColor": "#ffffff",
+      "fillStyle": "solid", "strokeWidth": 2, "roughness": 1,
+      "roundness": { "type": 3 }, "isDeleted": false
+    },
+    {
+      "type": "text", "id": "vC-t", "x": 292, "y": 338, "width": 20, "height": 20,
+      "text": "C", "fontSize": 18, "fontFamily": 1, "strokeColor": "#1e1e1e",
+      "textAlign": "center", "verticalAlign": "middle", "lineHeight": 1.25, "isDeleted": false
+    },
+    {
+      "type": "rectangle",
+      "id": "vD", "x": 380, "y": 330, "width": 44, "height": 36,
+      "strokeColor": "#495057", "backgroundColor": "#ffffff",
+      "fillStyle": "solid", "strokeWidth": 2, "roughness": 1,
+      "roundness": { "type": 3 }, "isDeleted": false
+    },
+    {
+      "type": "text", "id": "vD-t", "x": 392, "y": 338, "width": 20, "height": 20,
+      "text": "D", "fontSize": 18, "fontFamily": 1, "strokeColor": "#1e1e1e",
+      "textAlign": "center", "verticalAlign": "middle", "lineHeight": 1.25, "isDeleted": false
+    },
+    {
+      "type": "rectangle",
+      "id": "vE", "x": 480, "y": 330, "width": 44, "height": 36,
+      "strokeColor": "#495057", "backgroundColor": "#ffffff",
+      "fillStyle": "solid", "strokeWidth": 2, "roughness": 1,
+      "roundness": { "type": 3 }, "isDeleted": false
+    },
+    {
+      "type": "text", "id": "vE-t", "x": 492, "y": 338, "width": 20, "height": 20,
+      "text": "E", "fontSize": 18, "fontFamily": 1, "strokeColor": "#1e1e1e",
+      "textAlign": "center", "verticalAlign": "middle", "lineHeight": 1.25, "isDeleted": false
+    },
+    {
+      "type": "arrow",
+      "id": "ab", "x": 124, "y": 348, "width": 56, "height": 0,
+      "points": [[0, 0], [56, 0]],
+      "strokeColor": "#495057", "isDeleted": false
+    },
+    {
+      "type": "text",
+      "id": "q01-nota",
+      "x": 60, "y": 385, "width": 540, "height": 80,
+      "text": "Obs.: C possui laço C→C (reprocessamento interno).\nE→A fecha o ciclo de faturamento com o atendimento.\nTotal conferido: 10 arcos.",
+      "fontSize": 15, "fontFamily": 1, "strokeColor": "#1971c2",
+      "textAlign": "left", "verticalAlign": "top", "lineHeight": 1.25,
+      "isDeleted": false
+    },
+    {
+      "type": "text",
+      "id": "q01-leg",
+      "x": 60, "y": 468, "width": 540, "height": 55,
+      "text": "Cada linha da lista de adjacência = todas as setas que saem daquele serviço.",
+      "fontSize": 14, "fontFamily": 1, "strokeColor": "#868e96",
+      "textAlign": "left", "verticalAlign": "top", "lineHeight": 1.25,
+      "isDeleted": false
+    }
+  ],
+  "appState": { "viewBackgroundColor": "#ffffff", "gridSize": null },
+  "files": {}
+}
